@@ -1,0 +1,57 @@
+type: custom:ecowitt-dashboard-card
+title: Stazione meteo Ecowitt
+entity_prefix: sensor.ws2900_
+
+# Lingua e personalizzazione testi
+language: it                # auto | it | en | es | fr | de | pt | nl
+ecowitt_labels: true        # false per tradurre tutto nella lingua scelta
+# labels:                   # Esempio override o lingua personalizzata libera:
+#   outdoor: Esterno
+#   indoor: Interno
+#   updated_at: Aggiornato alle
+#   sec_long_plural: seconds
+#   batt_normal: OK
+#   moonPhases:
+#     full_moon: Luna piena
+#   forecast:
+#     fair: Sole e alta pressione
+
+# Aspetto (i default replicano già il layout originale)
+theme: auto
+color_palette: ecowitt      # ecowitt | high_contrast
+inner_border_radius: 0
+show_border: true
+show_inner_borders: true
+show_shadow: false
+rain_list_align: center
+battery_table_divider: true
+
+# Header, meteo, sole e luna
+forecast_icon_style: svg    # svg | emoji | mdi_colored | mdi
+forecast_icon_size: 32
+relative_time_style: long   # long (7 secondi fa) | short (7s fa)
+time_format: 24h            # 24h | 12h
+show_seconds: true
+sun_day_mode: auto          # auto | today | hidden
+moon_placement: above       # above | inside
+stale_threshold_minutes: 15
+
+# Unità e formattazione (opzionali)
+unit_system: auto           # auto | metric | imperial
+decimal_separator: "."      # "." | ","
+vpd_unit: kPa
+decimals:
+  temp: 1
+  humidity: 0
+  vpd: 3
+  rain: 1
+  wind: 1
+  pressure: 1
+
+# Sensori batteria multipli opzionali
+# battery_sensors:
+#   - entity: binary_sensor.ws2900_wh65batt
+#     name: Sensor Array
+#   - entity: sensor.ws2900_temp_batteria
+#     name: Sensore Esterno
+#     low_threshold: 25
