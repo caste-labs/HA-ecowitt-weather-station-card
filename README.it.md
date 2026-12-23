@@ -68,8 +68,6 @@ HA-ecowitt-weather-station-card/
 2. Inserisci `https://github.com/caste-labs/HA-ecowitt-weather-station-card` e seleziona la categoria **Dashboard**.
 3. Clicca su **Scarica** e forza il ricaricamento del browser (`Ctrl + Shift + R`).
 
-*(Ricordati di creare una **Release** su GitHub, es. `v1.0.0`, affinché HACS rilevi correttamente la versione.)*
-
 ### Opzione B — Manuale (senza HACS)
 1. Copia `ecowitt-weather-station-card.js` in `/config/www/custom-cards/ecowitt-weather-station-card.js`.
 2. In Home Assistant vai su **Impostazioni → Dashboard → ⋮ → Risorse → Aggiungi risorsa**.
@@ -80,7 +78,7 @@ HA-ecowitt-weather-station-card/
 
 ## ⚙️ Configurazione
 
-Consulta [examples/lovelace-card.yaml](examples/lovelace-card.yaml) per un esempio YAML pronto all'uso e adatta gli `entity_id` ai sensori MQTT della tua stazione Ecowitt.
+Consulta [examples/lovelace-card.yaml](examples/lovelace-card.yaml) per un esempio YAML pronto all'uso e adatta gli `entity_prefix` ai sensori MQTT della tua stazione Ecowitt.
 
 ## 📄 Licenza
 
